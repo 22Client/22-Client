@@ -10,10 +10,11 @@ Abra 22.Client.Setup.msi. O Windows cria atalhos em Iniciar e na Área de Trabal
 
 ## Atualizações
 
-O launcher consulta o GitHub ao abrir. Na edição instalada clique em Atualizações e Baixar instalador. Feche o launcher e abra o MSI na pasta exibida. A versão portátil continua usando Atualizar e reiniciar. O manifesto assinado com Ed25519 contém os hashes SHA-256 dos dois pacotes.
+A partir da versão 0.1.4, abra Atualizações e clique em **Atualizar**. O launcher baixa o pacote, verifica a assinatura e a integridade, instala a atualização e reinicia. Aguarde a reabertura. Quem ainda usa a versão 0.1.2 precisa instalar o novo MSI uma vez. A versão portátil abre a nova cópia diretamente. O manifesto assinado com Ed25519 contém os hashes SHA-256 dos dois pacotes.
 
 ## Desinstalação
 
 Use Configurações do Windows > Aplicativos > Aplicativos instalados > 22 Client. Os mundos, mods e configurações permanecem em %APPDATA%\.22-client.
 
 Projeto independente, sem vínculo oficial com Mojang ou Microsoft.
+
