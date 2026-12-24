@@ -1,8 +1,10 @@
-# 22 Client
+# BR Client
 
 Launcher independente para Windows x64 e Minecraft Java 1.8.9 com Forge 11.15.1.2318.
 
 [Instalar no Windows](https://github.com/22Client/22-Client/releases/latest/download/22.Client.Setup.msi) · [Versão portátil](https://github.com/22Client/22-Client/releases/latest/download/22.Client.exe) · [Novidades](https://github.com/22Client/22-Client/releases/latest)
+
+O botão **Tema vermelho** troca a aparência do launcher. O HUD e o menu recebem o tema ao iniciar uma nova partida pelo launcher. A pasta de dados e o canal de atualizações anteriores foram mantidos para compatibilidade.
 
 ## Instalação
 
@@ -14,7 +16,8 @@ A partir da versão 0.1.4, abra Atualizações e clique em **Atualizar**. O laun
 
 ## Desinstalação
 
-Use Configurações do Windows > Aplicativos > Aplicativos instalados > 22 Client. Os mundos, mods e configurações permanecem em %APPDATA%\.22-client.
+Use Configurações do Windows > Aplicativos > Aplicativos instalados > BR Client. Os mundos, mods e configurações permanecem em %APPDATA%\.22-client.
 
 Projeto independente, sem vínculo oficial com Mojang ou Microsoft.
+
 
